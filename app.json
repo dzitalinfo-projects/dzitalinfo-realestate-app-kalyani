@@ -10,12 +10,12 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.veerababu1990.dzitalinforealestateapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png",
-        "package": "com.veerababu1990.dzitalinforealestateapp"
+        "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
     },
@@ -29,6 +29,11 @@
       "expo-font",
       "expo-sharing"
     ],
-    "scheme": "dzitalinfo"
+    "scheme": "dzitalinfo",
+    "extra": {
+      "eas": {
+        "projectId": "99028cf4-90a2-4645-991b-fb75f1ed79a0"
+      }
+    }
   }
 }
