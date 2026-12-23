@@ -601,5 +601,5 @@ const styles = StyleSheet.create({
   alignItems: 'center',
   justifyContent: 'center',
 },
-  cancelText: { color: '#334155', fontWeight: '600', whiteSpace: 'nowrap' as any },
+  cancelText: { color: '#334155', fontWeight: '600' },
 });
