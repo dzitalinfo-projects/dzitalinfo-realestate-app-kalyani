@@ -1,6 +1,9 @@
+import 'react-native-gesture-handler';
 import { useEffect } from 'react';
 import { Platform } from 'react-native';
 import { Slot, useSegments } from 'expo-router';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { MenuProvider } from '../components/layout/MenuContext';
 import { Sidebar } from '../components/layout/Sidebar';
 
@@ -38,13 +41,17 @@ function AppShell() {
 export default function RootLayout() {
   const SafeProvider = typeof MenuProvider === 'function' ? MenuProvider : null;
 
-  if (!SafeProvider) {
-    return <AppShell />;
-  }
-
   return (
-    <SafeProvider>
-      <AppShell />
-    </SafeProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider>
+        {SafeProvider ? (
+          <SafeProvider>
+            <AppShell />
+          </SafeProvider>
+        ) : (
+          <AppShell />
+        )}
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
