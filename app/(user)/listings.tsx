@@ -1,3 +1,4 @@
+import * as FileSystem from 'expo-file-system/legacy';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   View,
